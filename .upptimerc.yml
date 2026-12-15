@@ -3,12 +3,12 @@ owner: RiversoftStudios # Your GitHub organization or username, where this repos
 repo: uptime # The name of this repository
 
 sites:
-  - name: River Games
-    url: https://riversoftstudios.github.io/river-site
+  - name: Riversoft.ca
+    url: https://www.riversoft.ca
   - name: Riverpedia
-    url: https://wiki.rivergames.ca
+    url: https://wiki.riversoft.ca
   - name: River Blogs
-    url: https://blog.rivergames.ca
+    url: https://blog.riversoft.ca
   - name: PMC Studios
     url: https://pmcstudios.uk
   - name: Little Blue Guy
