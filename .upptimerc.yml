@@ -14,7 +14,7 @@ sites:
   - name: Little Blue Guy
     url: https://littlebluedev.ca
   - name: RiverCraft MP (ClassiCube / Minecraft)
-    url: 24.141.138.159
+    url: mc.riversoft.ca
     check: "tcp-ping"
     port: 25565
 
