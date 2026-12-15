@@ -4,17 +4,17 @@
     "url": "https://riversoftstudios.github.io/river-site",
     "icon": "https://icons.duckduckgo.com/ip3/riversoftstudios.github.io.ico",
     "slug": "river-games",
-    "status": "up",
+    "status": "down",
     "uptime": "50.05%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "50.05%",
-    "time": 622,
-    "timeDay": 244,
-    "timeWeek": 237,
-    "timeMonth": 246,
-    "timeYear": 622,
+    "time": 618,
+    "timeDay": 161,
+    "timeWeek": 217,
+    "timeMonth": 241,
+    "timeYear": 618,
     "dailyMinutesDown": {
       "2026-05-03": 74,
       "2026-10-30": 1348,
@@ -167,7 +167,8 @@
       "2026-06-05": 1440,
       "2026-06-04": 1440,
       "2026-06-03": 1440,
-      "2026-06-02": 957
+      "2026-06-02": 957,
+      "2026-12-15": 5
     }
   },
   {
@@ -191,7 +192,7 @@
       "2026-05-03": 74,
       "2026-05-06": 101,
       "2026-05-23": 57,
-      "2026-12-15": 1077,
+      "2026-12-15": 1107,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -407,7 +408,7 @@
     "timeMonth": 0,
     "timeYear": 732,
     "dailyMinutesDown": {
-      "2026-12-15": 1077,
+      "2026-12-15": 1107,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -722,11 +723,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.61%",
-    "time": 198,
-    "timeDay": 182,
-    "timeWeek": 161,
-    "timeMonth": 183,
-    "timeYear": 198,
+    "time": 197,
+    "timeDay": 155,
+    "timeWeek": 157,
+    "timeMonth": 181,
+    "timeYear": 197,
     "dailyMinutesDown": {
       "2026-10-29": 300
     }
@@ -743,23 +744,23 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 212,
-    "timeDay": 305,
-    "timeWeek": 188,
-    "timeMonth": 209,
+    "timeDay": 252,
+    "timeWeek": 189,
+    "timeMonth": 208,
     "timeYear": 212,
     "dailyMinutesDown": {}
   },
   {
     "name": "RiverCraft MP (ClassiCube / Minecraft)",
-    "url": "24.141.138.159",
+    "url": "mc.riversoft.ca",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "river-craft-mp-classi-cube-minecraft",
     "status": "down",
-    "uptime": "88.51%",
-    "uptimeDay": "92.61%",
-    "uptimeWeek": "98.94%",
-    "uptimeMonth": "95.87%",
-    "uptimeYear": "88.51%",
+    "uptime": "88.46%",
+    "uptimeDay": "90.53%",
+    "uptimeWeek": "98.65%",
+    "uptimeMonth": "95.80%",
+    "uptimeYear": "88.46%",
     "time": 90,
     "timeDay": 0,
     "timeWeek": 61,
@@ -773,7 +774,7 @@
       "2026-11-11": 904,
       "2026-11-20": 1383,
       "2026-11-19": 319,
-      "2026-12-15": 106
+      "2026-12-15": 136
     }
   }
 ]
