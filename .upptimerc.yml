@@ -7,14 +7,14 @@ sites:
     url: https://www.riversoft.ca
   - name: Riverpedia
     url: https://wiki.riversoft.ca
-  - name: River Blogs
-    url: https://blog.riversoft.ca
+#  - name: River Blogs
+#    url: https://blog.riversoft.ca
   - name: PMC Studios
     url: https://pmcstudios.uk
   - name: Little Blue Guy
     url: https://littlebluedev.ca
   - name: RiverCraft MP (ClassiCube / Minecraft)
-    url: mc.riversoft.ca
+    url: serv1.riversoft.ca
     check: "tcp-ping"
     port: 25565
 
